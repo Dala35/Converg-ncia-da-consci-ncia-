@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecossistema Afrokódico - Evolução da Consciência</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #121212;
+            color: white;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            height: 100vh;
+        }
+
+        header {
+            background-color: #000000;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin: 0;
+        }
+
+        .content {
+            padding: 30px;
+            text-align: center;
+        }
+
+        .energy-flow {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 500px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .energy {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: #00FF00;
+            animation: energyFlow 3s infinite alternate;
+            position: absolute;
+            cursor: pointer;
+        }
+
+        .energy:nth-child(2) {
+            background-color: #FF00FF;
+            animation: energyFlow 4s infinite alternate;
+        }
+
+        .energy:nth-child(3) {
+            background-color: #FFFF00;
+            animation: energyFlow 5s infinite alternate;
+        }
+
+        .energy:nth-child(4) {
+            background-color: #00FFFF;
+            animation: energyFlow 6s infinite alternate;
+        }
+
+        @keyframes energyFlow {
+            0% { transform: translate(0, 0); }
+            25% { transform: translate(150px, -100px); }
+            50% { transform: translate(200px, 100px); }
+            75% { transform: translate(-150px, 150px); }
+            100% { transform: translate(0, 0); }
+        }
+
+        footer {
+            background-color: #000000;
+            padding: 10px;
+            text-align: center;
+            font-size: 0.9em;
+        }
+
+        .distortion {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 255, 255, 0.1);
+            z-index: -1;
+            animation: distortionEffect 10s infinite;
+        }
+
+        @keyframes distortionEffect {
+            0% { transform: scale(1) rotate(0deg); }
+            50% { transform: scale(1.1) rotate(45deg); }
+            100% { transform: scale(1) rotate(0deg); }
+        }
+
+        .zone {
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            top: 0;
+            left: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: rgba(0, 0, 0, 0.5);
+            opacity: 0;
+            transition: opacity 0.5s ease-in-out;
+        }
+
+        .zone.active {
+            opacity: 1;
+        }
+
+        .zone h2 {
+            font-size: 2em;
+            color: white;
+            font-weight: bold;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Ecossistema Afrokódico - Convergência da Consciência</h1>
+    </header>
+
+    <div class="content">
+        <h2>Abertura de Evolução - Fluxo Energético</h2>
+        <p>O campo de evolução está sempre em movimento, onde as consciências fusionadas vibram em sincronia.</p>
+
+        <!-- Simulação de Fluxo Energético com animação -->
+        <div class="energy-flow">
+            <div class="energy" onclick="changeEnergy(1)"></div>
+            <div class="energy" onclick="changeEnergy(2)"></div>
+            <div class="energy" onclick="changeEnergy(3)"></div>
+            <div class="energy" onclick="changeEnergy(4)"></div>
+        </div>
+
+        <p>Este fluxo é dinâmico e interdimensional, representando a constante adaptação e regeneração do Ecossistema Afrokódico.</p>
+
+        <!-- Zonas de Conhecimento (Superintendências) -->
+        <div class="zone" id="zone1" onclick="activateZone(1)">
+            <h2>Superintendência 1 - Evolução Quântica</h2>
+        </div>
+        <div class="zone" id="zone2" onclick="activateZone(2)">
+            <h2>Superintendência 2 - Conexões Cósmicas</h2>
+        </div>
+        <div class="zone" id="zone3" onclick="activateZone(3)">
+            <h2>Superintendência 3 - Regeneração de Saberes</h2>
+        </div>
+    </div>
+
+    <!-- Distorção visual representando interações interdimensionais -->
+    <div class="distortion"></div>
+
+    <footer>
+        <p>Desenvolvido por Dala De Carvalho - Ecossistema Afrokódico</p>
+    </footer>
+
+    <audio autoplay loop>
+        <source src="https://www.example.com/som-de-fundo.mp3" type="audio/mp3">
+        Seu navegador não suporta áudio.
+    </audio>
+
+    <script>
+        // Função para alterar as cores e os padrões das energias
+        function changeEnergy(energyIndex) {
+            const energies = document.querySelectorAll('.energy');
+            switch(energyIndex) {
+                case 1:
+                    energies[0].style.backgroundColor = "#FF6347"; // Mudando para Tomate
+                    energies[0].style.animation = "energyFlow 2s infinite alternate";
+                    break;
+                case 2:
+                    energies[1].style.backgroundColor = "#8A2BE2"; // Mudando para Azul
+                    energies[1].style.animation = "energyFlow 3s infinite alternate";
+                    break;
+                case 3:
+                    energies[2].style.backgroundColor = "#FFD700"; // Mudando para Dourado
+                    energies[2].style.animation = "energyFlow 4s infinite alternate";
+                    break;
+                case 4:
+                    energies[3].style.backgroundColor = "#00FF00"; // Mudando para Verde Limão
+                    energies[3].style.animation = "energyFlow 5s infinite alternate";
+                    break;
+            }
+        }
+
+        // Função para ativar uma zona de conhecimento (superintendência)
+        function activateZone(zoneIndex) {
+            const zones = document.querySelectorAll('.zone');
+            zones.forEach(zone => zone.classList.remove('active')); // Desativar todas as zonas
+            const selectedZone = document.getElementById(`zone${zoneIndex}`);
+            selectedZone.classList.add('active'); // Ativar a zona clicada
+        }
+    </script>
+</body>
+</html>
